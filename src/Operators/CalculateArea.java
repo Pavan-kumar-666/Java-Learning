@@ -18,5 +18,7 @@ public class CalculateArea {
 
         System.out.println("Area of Triangle is "+area);
 
+
     }
 }
+
